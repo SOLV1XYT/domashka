@@ -1,0 +1,62 @@
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;        /* Ensures it touches the left edge */
+    width: 100%;    /* Fills the entire horizontal space */
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: #ff0000e7;
+    z-index: 1000;
+}
+
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;   /* Removes bullet points */
+    display: flex;      /* Aligns links horizontally */
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #04AA6D;     /* Changes color on hover */
+}
+
+/* Important: Add padding to body so content isn't hidden under the fixed menu */
+html, body {
+    height: 100%;
+    width: 100%;
+}
+body {
+    background-image: url('your-image.jpg');
+    background-size: cover;      /* Scales image to fill the screen */
+    background-position: center; /* Keeps the center of the image visible */
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps image still while scrolling */
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Prevents padding from making elements too wide */
+}
